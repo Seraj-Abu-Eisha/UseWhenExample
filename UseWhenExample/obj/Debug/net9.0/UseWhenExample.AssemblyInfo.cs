@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UseWhenExample")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+673132bfaad674432678c9b2e0a77f99a8129c53")]
 [assembly: System.Reflection.AssemblyProductAttribute("UseWhenExample")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UseWhenExample")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
